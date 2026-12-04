@@ -21,7 +21,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
   - [ ] [Program feature impact on the treewidth of the RVSDG IR](https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/2827695)
   - [ ] [Implementing RVSDG as a dialect of MLIR](https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/3088035/no.ntnu:inspera:142737689:35303838.pdf?sequence=1)
 ### AMD AI Engine
-- [ ] [An End-to-End Programming Model for AI Engine Architectures](https://dl.acm.org/doi/pdf/10.1145/3665283.3665294?casa_token=n7zkyyiiWxAAAAAA:E1oXHB4BPgg_tBP9ASSqUwVkzMs7y5j8XalEEsJfT2Ir8CiTMlaLePJm-v4h5SknK8Y0DqnuDr1A)
+- [ ] [An End-to-End Programming Model for AI Engine Architectures](https://dl.acm.org/doi/pdf/10.1145/3665283.3665294?casa_token=n7zkyyiiWxAAAAAA:E1oXHB4BPgg_tBP9ASSqUwVkzMs7y5j8XalEEsJfT2Ir8CiTM[...]
   - [ ] [Exploring the Versal AI Engines for Accelerating Stencil-based Atmospheric Advection Simulation] (https://dl.acm.org/doi/10.1145/3543622.3573047)
   - [ ] [AN END-TO-END PROGRAMMING MODEL FOR AI ENGINE ARCHITECTURES, THESIS](file:///Users/u1418973/Downloads/Levental_uchicago_0330D_17419.pdf)
   - [ ] [AI Engines and Their Applications](https://docs.amd.com/v/u/en-US/wp506-ai-engine) 
@@ -31,7 +31,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [AI Accelerators for Large Language Model Inference: Architecture Analysis and Scaling Strategies](https://arxiv.org/abs/2506.00008) by Amit Sharma, arXiv 2025
 - [Evaluating Emerging AI/ML Accelerators: IPU, RDU, and NVIDIA/AMD GPUs](https://arxiv.org/abs/2002.03794) by Hongwu Peng et al., arXiv 2024
 - [Revet: A Language and Compiler for Dataflow Threads](https://arxiv.org/pdf/2302.06124) by Alexander C. Rucker et al., arXiv 2024
-- [Generating SIMD Instructions for Cerebras CS-1 using Polyhedral Compilation Techniques](https://cerebras.net/wp-content/uploads/2021/04/IMPACT_2020_paper_3.pdf) by Sven Verdoolaege et.al IMPACT 2020
+- [Generating SIMD Instructions for Cerebras CS-1 using Polyhedral Compilation Techniques](https://cerebras.net/wp-content/uploads/2021/04/IMPACT_2020_paper_3.pdf) by Sven Verdoolaege et.al IMPACT[...]
 - [Benchmarking and In-depth Performance Study of Large Language Models on Habana Gaudi Processors](https://dl.acm.org/doi/10.1145/3624062.3624257) by Zhang et. al SC23(INTEL GAUDI)
 
 ## SC24 papers related to AI Accelerators
@@ -61,8 +61,8 @@ A list of the awesome compilers, programming, performance, and porting-related p
 
 ### 2024
 - [Breaking the Molecular Dynamics Timescale Barrier Using a Wafer-Scale System](https://arxiv.org/abs/2405.07898) by Kylee Santos et al., arXiv 2024
-- [2D Collective Communication for the Cerebras Wafer-Scale Engine](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/698365/1/bt_Louis_Schnyder.pdf) by Louis Schnyder Bachelor's Thesis ETHZ, 2024
-- [CereSZ: Enabling and Scaling Error-bounded Lossy Compression on Cerebras CS-2](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/698365/1/bt_Louis_Schnyder.pdf) by Shihui Song et al., HPDC 2024
+- [2D Collective Communication for the Cerebras Wafer-Scale Engine](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/698365/1/bt_Louis_Schnyder.pdf) by Louis Schnyder Bachelor[...]
+- [CereSZ: Enabling and Scaling Error-bounded Lossy Compression on Cerebras CS-2](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/698365/1/bt_Louis_Schnyder.pdf) by Shihui So[...]
 - [Slide FFT on a homogeneous mesh in wafer-scale computing](https://arxiv.org/pdf/2401.05427) by Maurice H.P.M. van Putten et al., arXiv 2024
 - [Near-Optimal Wafer-Scale Reduce](https://spcl.inf.ethz.ch/Publications/.pdf/luczynski-gianinazzi-hpdc-2024) by Piotr Luczynski et al., HPDC 2024
 - [Automated Code Generation of High-Order Stencils for a Dataflow Architecture](https://sc24.conference-program.com/presentation/?id=pap440&sess=sess403)
@@ -76,6 +76,21 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [Scalable Distributed High-Order Stencil Computations(25 point stencils)(kernel)](https://ieeexplore.ieee.org/document/10046080)
 - [The Spatial Computer: A model for energy-efficient parallel computation(modelling)](https://arxiv.org/pdf/2205.04934)
 - [Sparse Matrix Multiplication on Cerebras WSE-2: SpMM in Spatial Computing(kernel)](https://filipdob.ro/papers/ProjectCerebras.pdf)
+- [Exploring Sparse Matrix Multiplication Kernels on the Cerebras CS-3](https://arxiv.org/abs/2604.27985)
+  - Studies SpMM and SDDMM kernel designs on CS-3 and analyzes performance across different sparsity regimes.
+- [CereSpMM: Accelerating General Sparse Matrix-Matrix Multiplication on Cerebras CS-3](https://github.com/AnonymousSC2026/CereSpMM/tree/main)
+- [Sparse Matrix Multiplication on Cerebras WSE-2: Evaluating SpMM Algorithms in Spatial Computing](https://filipdob.ro/papers/ProjectCerebras.pdf)
+  - Evaluates multiple sparse matrix multiplication algorithms and sparse storage formats on the WSE-2 architecture.
+- [Enabling High-Sparsity Foundational Llama Models with Efficient Pretraining and Deployment](https://arxiv.org/abs/2405.03594)
+  - Demonstrates highly sparse Llama models that retain accuracy while benefiting from Cerebras sparse execution.
+- [Phoenix: Enabling Unstructured Sparse Fine-Tuning and Inference for Foundation Models on Wafer-Scale Engine](https://www.alcf.anl.gov/publications/enabling-unstructured-sparse-fine-tuning-and-inference-foundation-models-wafer-scale)
+  - Introduces methods for efficient unstructured sparse fine-tuning and inference on Cerebras wafer-scale systems.
+- [SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models](https://arxiv.org/abs/2303.10464)
+  - Uses sparse pretraining followed by dense finetuning to reduce training FLOPs without sacrificing model quality.
+- [Sparse-IFT: Sparse Iso-FLOP Transformations for Maximizing Training Efficiency](https://proceedings.mlr.press/v235/thangarasa24a.html)
+  - Explores sparsity transformations that improve model quality under a fixed training compute budget.
+- [MediSwift: Efficient Sparse Pre-trained Biomedical Language Models](https://arxiv.org/abs/2403.00952)
+  - Applies sparse pretraining techniques to biomedical language models for more efficient training.
 - [Parallel Sparse Tensor-times-Vector on Cerebras WSE-2(MS Thesis)](https://repository.lib.ncsu.edu/server/api/core/bitstreams/ff6d682f-4e2a-433e-9552-716acc8ebd04/content)
 - [An MLIR Lowering Pipeline for Stencils at Wafer-Scale(tools/compiler)](?)
 - [Near Optimal Wafer Scale Reduce(communication optimization)](https://arxiv.org/pdf/2404.15888)
@@ -91,7 +106,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [DACE: Data-Centric Parallel Programming; Johannes de Fine Licht (ETH Zurich)](https://www.youtube.com/watch?v=t0T34AWDpgo)
 - [StencilFlow](https://youtu.be/HZ6n0vctp2o?si=gz8AF8mi9RjtTUHI)
 - [Portable, high-performance Python on CPUs, GPUs, FPGAs (XACC Winter school 2022)](https://www.youtube.com/watch?v=FGYGxI5BKcM)
-- [Stateful Dataflow Multigraphs: Data-Centric Performance Portability on Heterogeneous Architectures](https://youtu.be/ujKZXUmFAlw?si=zo8x7xP3u-ovRyr7)
+- [Stateful Dataflow Multigraphs: Data-Centric Performance Portability on Heterogeneous Architectures](https://youtu.be/ujKZXUmFAlw?si=zo8x7xV8YlQbYdM)
 - [Bridging Control-Centric and Data-Centric Optimization](https://spcl.inf.ethz.ch/Publications/.pdf/dcir-cgo23.pdf)
 - [A Data-Centric Optimization Framework for Machine Learning](https://dl.acm.org/doi/pdf/10.1145/3524059.3532364)
 - [Lifting C Semantics for Dataflow Optimization](https://spcl.inf.ethz.ch/Publications/.pdf/calotoiu-c2dace.pdf)
@@ -100,7 +115,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
 
 ## Dataflow learning
 - [Dataflow for exascale, 2012 video](https://www.youtube.com/watch?v=rJ2MrtZPWFc)
-- [Stanford Seminar - Multiscale Dataflow Computing: Competitive Advantage at the Exascale Frontier, Maxeler(A Groq acquired company now)](https://www.youtube.com/watch?v=Nwdu7QlFUnA) DataFlow hardware since 2000!
+- [Stanford Seminar - Multiscale Dataflow Computing: Competitive Advantage at the Exascale Frontier, Maxeler(A Groq acquired company now)](https://www.youtube.com/watch?v=Nwdu7QlFUnA) DataFlow ha[...]
 
 
 ## Spatial Computing general literature
@@ -114,7 +129,8 @@ A list of the awesome compilers, programming, performance, and porting-related p
 1. [**Spatial Computing Podcast**](https://www.youtube.com/watch?v=lTlpJ2Mz4zs)
 
 ### Conference Talks
-1. [**ATPESC23 - Talk on Dataflow Architectures by Monsalve Diaz and Raskar**](https://extremecomputingtraining.anl.gov/wp-content/uploads/sites/96/2023/08/ATPESC-2023-Track-1-Talk-6-Monsalve-Diaz-Raskar-Dataflow-Architectures.pdf)
+1. [**ATPESC23 - Talk on Dataflow Architectures by Monsalve Diaz and Raskar**](https://extremecomputingtraining.anl.gov/wp-content/uploads/sites/96/2023/08/ATPESC-2023-Track-1-Talk-6-Monsalve-Dia[...]
 
 ### Contribute
-We encourage all contributions to this repository. Open an [issue](https://github.com/Sameeranjoshi/awesome-ai-accelerators/issues) or send a [pull request](https://github.com/Sameeranjoshi/awesome-ai-accelerators/pulls).
+We encourage all contributions to this repository. Open an [issue](https://github.com/Sameeranjoshi/awesome-ai-accelerators/issues) or send a [pull request](https://github.com/Sameeranjoshi/awesome-ai-accelerators/pulls)
+
