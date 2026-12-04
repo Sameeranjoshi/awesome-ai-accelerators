@@ -28,6 +28,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
 
 ## Papers
 
+- [AI Accelerators for Large Language Model Inference: Architecture Analysis and Scaling Strategies](https://arxiv.org/abs/2506.00008) by Amit Sharma, arXiv 2025
 - [Evaluating Emerging AI/ML Accelerators: IPU, RDU, and NVIDIA/AMD GPUs](https://arxiv.org/abs/2002.03794) by Hongwu Peng et al., arXiv 2024
 - [Revet: A Language and Compiler for Dataflow Threads](https://arxiv.org/pdf/2302.06124) by Alexander C. Rucker et al., arXiv 2024
 - [Generating SIMD Instructions for Cerebras CS-1 using Polyhedral Compilation Techniques](https://cerebras.net/wp-content/uploads/2021/04/IMPACT_2020_paper_3.pdf) by Sven Verdoolaege et.al IMPACT 2020
@@ -67,7 +68,21 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [Automated Code Generation of High-Order Stencils for a Dataflow Architecture](https://sc24.conference-program.com/presentation/?id=pap440&sess=sess403)
 - [Fast Molecular Dynamics on Wafer-Scale System](https://sc24.conference-program.com/presentation/?id=pap657&sess=sess384)
 - [Matrix-Free Finite-Volume Kernels on a Dataflow Architecture](https://sc24.conference-program.com/presentation/?id=pap439&sess=sess382)
+
+### Newly added
+
+- [SPADA(tools)](https://arxiv.org/pdf/2511.09447)
+- [Matrix Free Finite Volume Kernels on dataflow architectures(kernel)](https://arxiv.org/pdf/2408.03452)
+- [Scalable Distributed High-Order Stencil Computations(25 point stencils)(kernel)](https://ieeexplore.ieee.org/document/10046080)
+- [The Spatial Computer: A model for energy-efficient parallel computation(modelling)](https://arxiv.org/pdf/2205.04934)
+- [Sparse Matrix Multiplication on Cerebras WSE-2: SpMM in Spatial Computing(kernel)](https://filipdob.ro/papers/ProjectCerebras.pdf)
+- [Parallel Sparse Tensor-times-Vector on Cerebras WSE-2(MS Thesis)](https://repository.lib.ncsu.edu/server/api/core/bitstreams/ff6d682f-4e2a-433e-9552-716acc8ebd04/content)
+- [An MLIR Lowering Pipeline for Stencils at Wafer-Scale(tools/compiler)](?)
+- [Near Optimal Wafer Scale Reduce(communication optimization)](https://arxiv.org/pdf/2404.15888)
+- [Automated Code Generation for High-Order Stencils for a dataflow Architecture(codegen/automation)](https://dl.acm.org/doi/pdf/10.1109/SC41406.2024.00025)
+- [A COMPARISON OF THE CEREBRAS WAFER-SCALE INTEGRATION TECHNOLOGY WITH NVIDIA GPU-BASED SYSTEMS FOR ARTIFICIAL INTELLIGENCE](https://arxiv.org/pdf/2503.11698v1)
 - [Trackable Agent-based Evolution Models at Wafer Scale](https://doi.org/10.1162/isal_a_00830)
+
 
 ## Tutorials
 - [Argonne ALCF Training](https://www.alcf.anl.gov/ai-testbed-training-workshops)
