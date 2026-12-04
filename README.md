@@ -81,6 +81,7 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [Near Optimal Wafer Scale Reduce(communication optimization)](https://arxiv.org/pdf/2404.15888)
 - [Automated Code Generation for High-Order Stencils for a dataflow Architecture(codegen/automation)](https://dl.acm.org/doi/pdf/10.1109/SC41406.2024.00025)
 - [A COMPARISON OF THE CEREBRAS WAFER-SCALE INTEGRATION TECHNOLOGY WITH NVIDIA GPU-BASED SYSTEMS FOR ARTIFICIAL INTELLIGENCE](https://arxiv.org/pdf/2503.11698v1)
+- [Trackable Agent-based Evolution Models at Wafer Scale](https://doi.org/10.1162/isal_a_00830)
 
 
 ## Tutorials
@@ -102,6 +103,8 @@ A list of the awesome compilers, programming, performance, and porting-related p
 - [Dataflow for exascale, 2012 video](https://www.youtube.com/watch?v=rJ2MrtZPWFc)
 - [Stanford Seminar - Multiscale Dataflow Computing: Competitive Advantage at the Exascale Frontier, Maxeler(A Groq acquired company now)](https://www.youtube.com/watch?v=Nwdu7QlFUnA) DataFlow hardware since 2000!
 
+## Repositories
+- [Cerebras SDK Kernel for Agent-based Evolution Simulations](https://github.com/mmore500/wse-sketches)
 
 ## Spatial Computing general literature
 ### Lectures and Talks
